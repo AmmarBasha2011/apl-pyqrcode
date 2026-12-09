@@ -1,20 +1,20 @@
 {
-  "name": "pyqrcode",
-  "package": "PyQRCode",
-  "version": "1.0.0",
-  "title": "مكتبة pyqrcode — مكتبة pyqrcode للغة APL للغة APL",
-  "description": "مكتبة pyqrcode للغة APL. كلمات عربية للغة APL تلف حزمة pyqrcode.",
-  "entry": "pyqrcode_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "PyQRCode"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyqrcode"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyqrcode"
+ "name": "pyqrcode",
+ "package": "PyQRCode",
+ "version": "1.0.0",
+ "title": "مكتبة pyqrcode للغة APL",
+ "description": "مكتبة pyqrcode للغة APL. كلمات عربية للغة APL تلف حزمة pyqrcode.",
+ "entry": "pyqrcode_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "PyQRCode"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyqrcode"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyqrcode"
 }
